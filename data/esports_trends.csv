@@ -1,0 +1,481 @@
+year,region,game,audience_millions,prize_pool_millions_usd,hours_watched_millions,peak_viewers,co_stream_share,mobile_title
+2015,Asia-Pacific,League of Legends,181.57,30.32,3300.5,1934159,0.1,False
+2015,Asia-Pacific,Counter-Strike 2,102.03,27.09,1858.9,2044430,0.1,False
+2015,Asia-Pacific,Dota 2,125.23,22.47,1453.9,1388932,0.1,False
+2015,Asia-Pacific,VALORANT,117.69,20.94,1805.7,1524206,0.1,False
+2015,Asia-Pacific,Mobile Legends: Bang Bang,159.44,23.61,2268.5,2511631,0.1,True
+2015,Asia-Pacific,Free Fire,184.78,34.08,3339.2,1624181,0.1,True
+2015,Asia-Pacific,Fortnite,161.24,16.79,3890.8,3936723,0.1,False
+2015,Asia-Pacific,PUBG Mobile,196.53,20.39,3858.2,3042748,0.1,True
+2015,North America,League of Legends,25.07,2.15,588.0,310802,0.1,False
+2015,North America,Counter-Strike 2,37.62,6.64,650.5,419145,0.1,False
+2015,North America,Dota 2,54.97,11.41,1276.1,998569,0.1,False
+2015,North America,VALORANT,40.22,5.36,352.7,544260,0.1,False
+2015,North America,Mobile Legends: Bang Bang,29.79,6.97,419.1,380651,0.1,True
+2015,North America,Free Fire,31.88,7.76,295.5,789951,0.1,True
+2015,North America,Fortnite,38.56,3.55,843.0,771784,0.1,False
+2015,North America,PUBG Mobile,47.22,3.91,665.5,470746,0.1,True
+2015,Europe,League of Legends,73.12,9.26,664.0,971562,0.1,False
+2015,Europe,Counter-Strike 2,50.71,8.45,1170.6,812823,0.1,False
+2015,Europe,Dota 2,40.77,7.58,715.2,860526,0.1,False
+2015,Europe,VALORANT,54.22,7.97,457.2,533213,0.1,False
+2015,Europe,Mobile Legends: Bang Bang,35.6,4.4,592.6,834052,0.1,True
+2015,Europe,Free Fire,41.62,8.67,494.9,387444,0.1,True
+2015,Europe,Fortnite,38.83,10.27,844.1,728764,0.1,False
+2015,Europe,PUBG Mobile,78.56,7.69,1820.4,1348707,0.1,True
+2015,Latin America,League of Legends,34.64,3.91,341.9,411353,0.1,False
+2015,Latin America,Counter-Strike 2,25.48,4.92,206.8,424998,0.1,False
+2015,Latin America,Dota 2,19.92,2.22,273.7,478733,0.1,False
+2015,Latin America,VALORANT,20.76,3.97,294.4,509050,0.1,False
+2015,Latin America,Mobile Legends: Bang Bang,29.61,5.25,388.4,380318,0.1,True
+2015,Latin America,Free Fire,15.77,2.42,140.0,200866,0.1,True
+2015,Latin America,Fortnite,28.52,3.29,465.5,706089,0.1,False
+2015,Latin America,PUBG Mobile,20.36,3.84,245.1,414909,0.1,True
+2015,Middle East & Africa,League of Legends,14.12,2.43,241.6,134664,0.1,False
+2015,Middle East & Africa,Counter-Strike 2,17.66,2.09,153.5,318675,0.1,False
+2015,Middle East & Africa,Dota 2,13.82,2.77,163.8,262104,0.1,False
+2015,Middle East & Africa,VALORANT,11.94,1.57,285.6,123429,0.1,False
+2015,Middle East & Africa,Mobile Legends: Bang Bang,11.07,2.98,253.6,137083,0.1,True
+2015,Middle East & Africa,Free Fire,19.07,2.86,324.2,230926,0.1,True
+2015,Middle East & Africa,Fortnite,11.72,2.27,220.0,161373,0.1,False
+2015,Middle East & Africa,PUBG Mobile,14.38,2.95,332.0,305745,0.1,True
+2016,Asia-Pacific,League of Legends,177.27,26.04,4126.1,3245766,0.1,False
+2016,Asia-Pacific,Counter-Strike 2,97.49,24.97,788.3,1046402,0.1,False
+2016,Asia-Pacific,Dota 2,213.62,42.3,2523.4,4295326,0.1,False
+2016,Asia-Pacific,VALORANT,140.28,34.79,2671.4,3147421,0.1,False
+2016,Asia-Pacific,Mobile Legends: Bang Bang,220.9,23.63,3148.1,2763142,0.1,True
+2016,Asia-Pacific,Free Fire,180.57,25.1,4182.9,3381978,0.1,True
+2016,Asia-Pacific,Fortnite,236.23,47.03,3867.8,2673966,0.1,False
+2016,Asia-Pacific,PUBG Mobile,205.21,21.83,3893.4,2259513,0.1,True
+2016,North America,League of Legends,64.24,14.24,918.1,530769,0.1,False
+2016,North America,Counter-Strike 2,52.42,14.65,1278.2,1179605,0.1,False
+2016,North America,Dota 2,32.05,8.4,429.0,348701,0.1,False
+2016,North America,VALORANT,49.36,9.3,873.2,476411,0.1,False
+2016,North America,Mobile Legends: Bang Bang,52.5,5.2,882.7,1203140,0.1,True
+2016,North America,Free Fire,51.72,10.67,729.9,671915,0.1,True
+2016,North America,Fortnite,56.37,12.69,1326.1,940971,0.1,False
+2016,North America,PUBG Mobile,45.05,8.57,898.0,969882,0.1,True
+2016,Europe,League of Legends,73.99,12.82,710.1,1319246,0.1,False
+2016,Europe,Counter-Strike 2,37.39,7.32,481.3,674709,0.1,False
+2016,Europe,Dota 2,30.68,9.22,433.4,311745,0.1,False
+2016,Europe,VALORANT,68.0,8.13,1264.1,642672,0.1,False
+2016,Europe,Mobile Legends: Bang Bang,39.16,7.45,737.6,796616,0.1,True
+2016,Europe,Free Fire,83.8,12.68,1803.2,1056201,0.1,True
+2016,Europe,Fortnite,47.68,5.58,1161.8,1059157,0.1,False
+2016,Europe,PUBG Mobile,67.21,8.69,716.5,823642,0.1,True
+2016,Latin America,League of Legends,30.25,5.98,385.9,732954,0.1,False
+2016,Latin America,Counter-Strike 2,32.59,6.56,493.3,398020,0.1,False
+2016,Latin America,Dota 2,26.16,2.26,260.9,229717,0.1,False
+2016,Latin America,VALORANT,19.36,3.78,311.0,187114,0.1,False
+2016,Latin America,Mobile Legends: Bang Bang,26.34,3.32,405.0,389129,0.1,True
+2016,Latin America,Free Fire,30.87,2.96,443.5,575335,0.1,True
+2016,Latin America,Fortnite,30.7,5.76,330.6,282415,0.1,False
+2016,Latin America,PUBG Mobile,24.2,6.0,580.4,430338,0.1,True
+2016,Middle East & Africa,League of Legends,16.13,2.7,278.6,387093,0.1,False
+2016,Middle East & Africa,Counter-Strike 2,18.03,3.96,204.3,165520,0.1,False
+2016,Middle East & Africa,Dota 2,9.2,1.25,180.5,84765,0.1,False
+2016,Middle East & Africa,VALORANT,16.3,1.39,356.1,208505,0.1,False
+2016,Middle East & Africa,Mobile Legends: Bang Bang,12.55,2.43,287.6,257204,0.1,True
+2016,Middle East & Africa,Free Fire,19.0,2.61,394.5,412644,0.1,True
+2016,Middle East & Africa,Fortnite,22.51,3.76,477.1,310461,0.1,False
+2016,Middle East & Africa,PUBG Mobile,25.75,3.87,534.7,536322,0.1,True
+2017,Asia-Pacific,League of Legends,167.12,29.72,3684.9,2246183,0.1,False
+2017,Asia-Pacific,Counter-Strike 2,265.33,29.13,6206.4,2534381,0.1,False
+2017,Asia-Pacific,Dota 2,212.89,53.76,3778.5,3989890,0.1,False
+2017,Asia-Pacific,VALORANT,185.48,34.42,3604.3,3856123,0.1,False
+2017,Asia-Pacific,Mobile Legends: Bang Bang,290.23,31.59,4761.2,2605798,0.1,True
+2017,Asia-Pacific,Free Fire,214.13,62.5,2990.4,2139174,0.1,True
+2017,Asia-Pacific,Fortnite,166.43,34.61,1617.5,1569364,0.1,False
+2017,Asia-Pacific,PUBG Mobile,202.97,66.47,4060.7,1904464,0.1,True
+2017,North America,League of Legends,35.43,5.33,506.6,772902,0.1,False
+2017,North America,Counter-Strike 2,72.01,15.52,1036.6,678260,0.1,False
+2017,North America,Dota 2,55.51,10.3,1299.4,549028,0.1,False
+2017,North America,VALORANT,35.51,8.78,318.1,355815,0.1,False
+2017,North America,Mobile Legends: Bang Bang,32.65,7.89,585.1,795343,0.1,True
+2017,North America,Free Fire,36.53,11.23,431.1,890425,0.1,True
+2017,North America,Fortnite,32.16,3.02,744.5,545783,0.1,False
+2017,North America,PUBG Mobile,51.36,13.4,1257.1,867532,0.1,True
+2017,Europe,League of Legends,79.25,14.41,1479.5,1421198,0.1,False
+2017,Europe,Counter-Strike 2,71.98,14.11,1738.8,1665178,0.1,False
+2017,Europe,Dota 2,67.32,10.26,753.9,1069301,0.1,False
+2017,Europe,VALORANT,60.75,6.98,1492.4,1504602,0.1,False
+2017,Europe,Mobile Legends: Bang Bang,78.27,12.83,1709.0,1537297,0.1,True
+2017,Europe,Free Fire,56.62,13.21,1367.1,1151425,0.1,True
+2017,Europe,Fortnite,70.27,21.38,1596.7,616152,0.1,False
+2017,Europe,PUBG Mobile,39.32,11.14,974.5,415113,0.1,True
+2017,Latin America,League of Legends,30.31,9.61,676.5,674502,0.1,False
+2017,Latin America,Counter-Strike 2,27.88,4.58,249.7,632778,0.1,False
+2017,Latin America,Dota 2,44.41,11.38,774.6,935783,0.1,False
+2017,Latin America,VALORANT,45.74,6.16,716.3,466401,0.1,False
+2017,Latin America,Mobile Legends: Bang Bang,42.07,6.04,816.9,778558,0.1,True
+2017,Latin America,Free Fire,22.18,6.31,373.7,468755,0.1,True
+2017,Latin America,Fortnite,34.31,6.5,601.7,785910,0.1,False
+2017,Latin America,PUBG Mobile,23.32,2.97,485.8,432397,0.1,True
+2017,Middle East & Africa,League of Legends,19.05,2.81,157.1,265931,0.1,False
+2017,Middle East & Africa,Counter-Strike 2,18.98,3.82,443.5,264152,0.1,False
+2017,Middle East & Africa,Dota 2,20.83,3.44,386.9,472001,0.1,False
+2017,Middle East & Africa,VALORANT,21.6,7.37,353.5,267652,0.1,False
+2017,Middle East & Africa,Mobile Legends: Bang Bang,21.33,3.65,289.9,400342,0.1,True
+2017,Middle East & Africa,Free Fire,12.17,1.89,123.8,128766,0.1,True
+2017,Middle East & Africa,Fortnite,13.9,1.84,192.8,323015,0.1,False
+2017,Middle East & Africa,PUBG Mobile,19.33,2.5,217.8,168058,0.1,True
+2018,Asia-Pacific,League of Legends,154.68,25.53,1470.7,1554647,0.1,False
+2018,Asia-Pacific,Counter-Strike 2,197.34,42.95,3267.6,3894849,0.1,False
+2018,Asia-Pacific,Dota 2,163.23,36.54,1532.7,3729901,0.1,False
+2018,Asia-Pacific,VALORANT,254.4,53.27,5521.9,5271279,0.1,False
+2018,Asia-Pacific,Mobile Legends: Bang Bang,152.52,33.38,2476.5,2823238,0.1,True
+2018,Asia-Pacific,Free Fire,203.54,57.28,1755.3,2501849,0.1,True
+2018,Asia-Pacific,Fortnite,312.97,60.76,5334.9,3074001,0.1,False
+2018,Asia-Pacific,PUBG Mobile,224.02,36.49,2817.6,3229033,0.1,True
+2018,North America,League of Legends,27.81,4.73,377.3,279095,0.1,False
+2018,North America,Counter-Strike 2,66.17,16.71,1417.1,1090078,0.1,False
+2018,North America,Dota 2,33.02,7.86,682.7,506505,0.1,False
+2018,North America,VALORANT,31.17,6.54,591.6,551796,0.1,False
+2018,North America,Mobile Legends: Bang Bang,51.37,10.57,618.2,499885,0.1,True
+2018,North America,Free Fire,31.54,5.15,352.3,405132,0.1,True
+2018,North America,Fortnite,41.6,4.63,703.7,623009,0.1,False
+2018,North America,PUBG Mobile,56.9,13.44,1393.0,1292460,0.1,True
+2018,Europe,League of Legends,82.54,13.63,1598.6,1964434,0.1,False
+2018,Europe,Counter-Strike 2,78.39,13.21,1652.6,876418,0.1,False
+2018,Europe,Dota 2,60.75,14.02,736.3,604591,0.1,False
+2018,Europe,VALORANT,72.64,19.07,771.8,1175308,0.1,False
+2018,Europe,Mobile Legends: Bang Bang,61.39,13.91,631.4,557269,0.1,True
+2018,Europe,Free Fire,94.26,29.54,1162.2,1846209,0.1,True
+2018,Europe,Fortnite,91.45,19.02,1371.8,1273910,0.1,False
+2018,Europe,PUBG Mobile,110.9,31.89,1121.6,2265182,0.1,True
+2018,Latin America,League of Legends,38.18,5.51,786.5,678340,0.1,False
+2018,Latin America,Counter-Strike 2,35.31,11.88,403.6,380771,0.1,False
+2018,Latin America,Dota 2,26.68,6.14,450.7,376186,0.1,False
+2018,Latin America,VALORANT,40.36,12.34,624.2,581545,0.1,False
+2018,Latin America,Mobile Legends: Bang Bang,28.94,8.71,478.8,345708,0.1,True
+2018,Latin America,Free Fire,40.77,9.92,954.5,758835,0.1,True
+2018,Latin America,Fortnite,26.42,5.63,361.8,273945,0.1,False
+2018,Latin America,PUBG Mobile,41.94,9.19,972.9,897844,0.1,True
+2018,Middle East & Africa,League of Legends,13.51,2.43,278.9,115756,0.1,False
+2018,Middle East & Africa,Counter-Strike 2,23.63,6.54,326.4,518881,0.1,False
+2018,Middle East & Africa,Dota 2,15.87,1.94,234.2,342156,0.1,False
+2018,Middle East & Africa,VALORANT,13.0,3.96,263.1,245689,0.1,False
+2018,Middle East & Africa,Mobile Legends: Bang Bang,23.79,3.91,330.2,263782,0.1,True
+2018,Middle East & Africa,Free Fire,27.76,5.38,440.2,669196,0.1,True
+2018,Middle East & Africa,Fortnite,15.14,3.27,278.5,125773,0.1,False
+2018,Middle East & Africa,PUBG Mobile,30.82,6.22,611.6,729907,0.1,True
+2019,Asia-Pacific,League of Legends,251.74,74.38,4610.5,3829082,0.28,False
+2019,Asia-Pacific,Counter-Strike 2,350.06,100.49,5483.4,3474346,0.28,False
+2019,Asia-Pacific,Dota 2,395.26,51.39,9349.7,9007365,0.28,False
+2019,Asia-Pacific,VALORANT,263.87,54.1,2356.6,3614644,0.28,False
+2019,Asia-Pacific,Mobile Legends: Bang Bang,249.83,61.38,3689.7,4280999,0.28,True
+2019,Asia-Pacific,Free Fire,314.45,67.07,6458.0,4932963,0.28,True
+2019,Asia-Pacific,Fortnite,191.82,29.62,2109.8,3159783,0.28,False
+2019,Asia-Pacific,PUBG Mobile,273.45,47.81,4886.6,5126798,0.28,True
+2019,North America,League of Legends,34.34,5.17,835.8,361523,0.28,False
+2019,North America,Counter-Strike 2,41.03,17.41,678.6,743607,0.28,False
+2019,North America,Dota 2,37.96,5.79,883.3,436107,0.28,False
+2019,North America,VALORANT,32.37,9.13,569.8,295106,0.28,False
+2019,North America,Mobile Legends: Bang Bang,63.23,15.6,979.7,936687,0.28,True
+2019,North America,Free Fire,47.69,8.92,1080.2,1148575,0.28,True
+2019,North America,Fortnite,43.1,12.83,644.2,363379,0.28,False
+2019,North America,PUBG Mobile,41.58,10.48,351.8,489572,0.28,True
+2019,Europe,League of Legends,66.43,7.64,649.1,1434899,0.28,False
+2019,Europe,Counter-Strike 2,62.43,10.27,605.0,757486,0.28,False
+2019,Europe,Dota 2,106.55,29.33,1571.9,2062632,0.28,False
+2019,Europe,VALORANT,55.5,19.97,456.3,524689,0.28,False
+2019,Europe,Mobile Legends: Bang Bang,49.2,9.78,881.2,746040,0.28,True
+2019,Europe,Free Fire,117.3,20.71,1455.7,1695478,0.28,True
+2019,Europe,Fortnite,77.04,22.56,1152.6,1339369,0.28,False
+2019,Europe,PUBG Mobile,68.97,25.73,1447.2,716086,0.28,True
+2019,Latin America,League of Legends,45.35,15.02,979.4,690571,0.28,False
+2019,Latin America,Counter-Strike 2,19.74,5.36,370.5,244461,0.28,False
+2019,Latin America,Dota 2,28.4,8.79,481.0,310081,0.28,False
+2019,Latin America,VALORANT,23.24,9.62,232.5,413731,0.28,False
+2019,Latin America,Mobile Legends: Bang Bang,29.46,7.85,651.3,339086,0.28,True
+2019,Latin America,Free Fire,18.32,7.09,418.7,332565,0.28,True
+2019,Latin America,Fortnite,40.54,6.07,954.5,612945,0.28,False
+2019,Latin America,PUBG Mobile,32.15,4.13,348.1,660585,0.28,True
+2019,Middle East & Africa,League of Legends,15.26,2.58,223.1,196999,0.28,False
+2019,Middle East & Africa,Counter-Strike 2,21.16,3.67,373.1,340603,0.28,False
+2019,Middle East & Africa,Dota 2,29.23,7.25,340.6,249318,0.28,False
+2019,Middle East & Africa,VALORANT,18.49,2.32,304.0,335587,0.28,False
+2019,Middle East & Africa,Mobile Legends: Bang Bang,21.15,2.74,196.2,431032,0.28,True
+2019,Middle East & Africa,Free Fire,23.57,4.84,287.3,516823,0.28,True
+2019,Middle East & Africa,Fortnite,29.39,4.98,530.1,415522,0.28,False
+2019,Middle East & Africa,PUBG Mobile,17.28,2.23,417.5,269325,0.28,True
+2020,Asia-Pacific,League of Legends,205.94,69.08,4211.1,4471374,0.31,False
+2020,Asia-Pacific,Counter-Strike 2,328.61,102.27,4023.6,5363008,0.31,False
+2020,Asia-Pacific,Dota 2,251.4,75.46,2179.7,5026668,0.31,False
+2020,Asia-Pacific,VALORANT,316.5,96.27,7457.7,2714615,0.31,False
+2020,Asia-Pacific,Mobile Legends: Bang Bang,288.1,110.94,7060.7,6929483,0.31,True
+2020,Asia-Pacific,Free Fire,303.57,88.57,4075.3,6706229,0.31,True
+2020,Asia-Pacific,Fortnite,177.03,30.91,1779.1,1647832,0.31,False
+2020,Asia-Pacific,PUBG Mobile,293.2,95.31,2671.4,3917152,0.31,True
+2020,North America,League of Legends,65.64,11.96,1223.5,1513734,0.31,False
+2020,North America,Counter-Strike 2,55.63,8.11,1267.9,465158,0.31,False
+2020,North America,Dota 2,74.94,26.49,1617.2,1870966,0.31,False
+2020,North America,VALORANT,55.56,11.25,897.7,1037111,0.31,False
+2020,North America,Mobile Legends: Bang Bang,88.38,23.33,1334.7,1340054,0.31,True
+2020,North America,Free Fire,60.75,10.29,852.2,782592,0.31,True
+2020,North America,Fortnite,42.63,6.43,354.0,1056793,0.31,False
+2020,North America,PUBG Mobile,51.22,15.74,599.8,1236965,0.31,True
+2020,Europe,League of Legends,87.83,23.95,2015.2,2113159,0.31,False
+2020,Europe,Counter-Strike 2,87.05,13.8,2163.1,1039212,0.31,False
+2020,Europe,Dota 2,122.71,31.86,2051.2,1462914,0.31,False
+2020,Europe,VALORANT,56.29,10.81,1196.3,785349,0.31,False
+2020,Europe,Mobile Legends: Bang Bang,65.62,19.0,1560.0,1634939,0.31,True
+2020,Europe,Free Fire,60.57,19.75,1201.3,643042,0.31,True
+2020,Europe,Fortnite,95.3,19.26,1632.3,1722980,0.31,False
+2020,Europe,PUBG Mobile,76.11,31.13,952.6,776472,0.31,True
+2020,Latin America,League of Legends,58.9,16.86,1281.7,1127251,0.31,False
+2020,Latin America,Counter-Strike 2,33.01,8.92,473.3,409881,0.31,False
+2020,Latin America,Dota 2,44.72,6.47,525.1,877162,0.31,False
+2020,Latin America,VALORANT,28.64,6.21,463.1,517596,0.31,False
+2020,Latin America,Mobile Legends: Bang Bang,44.96,14.01,792.0,563726,0.31,True
+2020,Latin America,Free Fire,55.4,14.25,1244.3,1260031,0.31,True
+2020,Latin America,Fortnite,50.31,13.19,984.2,931573,0.31,False
+2020,Latin America,PUBG Mobile,39.44,15.67,900.2,335165,0.31,True
+2020,Middle East & Africa,League of Legends,25.5,6.21,526.2,273644,0.31,False
+2020,Middle East & Africa,Counter-Strike 2,33.75,7.46,273.7,434678,0.31,False
+2020,Middle East & Africa,Dota 2,30.97,7.3,384.5,581566,0.31,False
+2020,Middle East & Africa,VALORANT,27.25,3.7,570.6,468798,0.31,False
+2020,Middle East & Africa,Mobile Legends: Bang Bang,30.49,9.16,727.0,297036,0.31,True
+2020,Middle East & Africa,Free Fire,34.47,4.52,452.1,690673,0.31,True
+2020,Middle East & Africa,Fortnite,16.04,3.26,297.6,140793,0.31,False
+2020,Middle East & Africa,PUBG Mobile,36.64,11.24,760.2,374192,0.31,True
+2021,Asia-Pacific,League of Legends,284.06,47.4,3835.2,4632131,0.34,False
+2021,Asia-Pacific,Counter-Strike 2,379.51,86.57,4801.4,9469203,0.34,False
+2021,Asia-Pacific,Dota 2,268.21,46.98,5769.8,5308648,0.34,False
+2021,Asia-Pacific,VALORANT,188.05,68.98,3596.8,2377959,0.34,False
+2021,Asia-Pacific,Mobile Legends: Bang Bang,340.34,95.45,8182.3,5151212,0.34,True
+2021,Asia-Pacific,Free Fire,309.69,64.71,7657.9,4632526,0.34,True
+2021,Asia-Pacific,Fortnite,341.05,70.57,2908.9,6506681,0.34,False
+2021,Asia-Pacific,PUBG Mobile,298.04,65.52,7289.7,3324272,0.34,True
+2021,North America,League of Legends,88.02,26.07,1968.1,1842819,0.34,False
+2021,North America,Counter-Strike 2,57.44,9.29,1358.7,1061686,0.34,False
+2021,North America,Dota 2,75.16,12.1,761.2,1477217,0.34,False
+2021,North America,VALORANT,50.87,14.83,462.4,910160,0.34,False
+2021,North America,Mobile Legends: Bang Bang,55.83,10.46,878.7,457652,0.34,True
+2021,North America,Free Fire,38.54,10.21,701.4,499352,0.34,True
+2021,North America,Fortnite,80.94,23.44,702.0,1308643,0.34,False
+2021,North America,PUBG Mobile,37.54,16.11,391.2,618674,0.34,True
+2021,Europe,League of Legends,108.61,27.56,887.0,1471710,0.34,False
+2021,Europe,Counter-Strike 2,77.75,20.5,665.9,725886,0.34,False
+2021,Europe,Dota 2,71.86,23.27,1417.1,1552795,0.34,False
+2021,Europe,VALORANT,60.5,10.92,1138.5,1210568,0.34,False
+2021,Europe,Mobile Legends: Bang Bang,67.42,8.2,1159.7,1351943,0.34,True
+2021,Europe,Free Fire,129.24,40.11,1779.7,2824118,0.34,True
+2021,Europe,Fortnite,70.59,16.53,1545.5,1107537,0.34,False
+2021,Europe,PUBG Mobile,103.43,32.62,970.9,933514,0.34,True
+2021,Latin America,League of Legends,28.11,11.56,329.7,691298,0.34,False
+2021,Latin America,Counter-Strike 2,30.97,11.84,594.5,509978,0.34,False
+2021,Latin America,Dota 2,46.34,8.03,1155.7,1138713,0.34,False
+2021,Latin America,VALORANT,40.21,13.96,371.1,342662,0.34,False
+2021,Latin America,Mobile Legends: Bang Bang,32.4,11.65,659.7,668262,0.34,True
+2021,Latin America,Free Fire,36.0,8.65,892.5,312578,0.34,True
+2021,Latin America,Fortnite,54.44,12.82,1106.7,885937,0.34,False
+2021,Latin America,PUBG Mobile,61.48,12.64,781.2,1110969,0.34,True
+2021,Middle East & Africa,League of Legends,29.99,9.86,561.9,613629,0.34,False
+2021,Middle East & Africa,Counter-Strike 2,19.54,6.56,216.0,235185,0.34,False
+2021,Middle East & Africa,Dota 2,30.64,12.31,501.5,373840,0.34,False
+2021,Middle East & Africa,VALORANT,32.34,8.68,456.2,584711,0.34,False
+2021,Middle East & Africa,Mobile Legends: Bang Bang,17.82,7.09,220.8,341587,0.34,True
+2021,Middle East & Africa,Free Fire,24.33,3.58,595.8,382382,0.34,True
+2021,Middle East & Africa,Fortnite,16.68,3.49,280.9,229051,0.34,False
+2021,Middle East & Africa,PUBG Mobile,31.32,6.24,579.1,626852,0.34,True
+2022,Asia-Pacific,League of Legends,197.6,32.77,4054.6,3810709,0.37,False
+2022,Asia-Pacific,Counter-Strike 2,346.24,106.45,6215.4,7880723,0.37,False
+2022,Asia-Pacific,Dota 2,200.67,48.98,1800.1,3417402,0.37,False
+2022,Asia-Pacific,VALORANT,341.92,69.86,5363.8,8163654,0.37,False
+2022,Asia-Pacific,Mobile Legends: Bang Bang,265.73,38.44,2795.9,6582800,0.37,True
+2022,Asia-Pacific,Free Fire,341.84,165.78,6448.7,7778329,0.37,True
+2022,Asia-Pacific,Fortnite,301.27,79.31,5825.6,3125393,0.37,False
+2022,Asia-Pacific,PUBG Mobile,178.95,62.56,2045.6,3480219,0.37,True
+2022,North America,League of Legends,75.37,28.27,1171.5,1715268,0.37,False
+2022,North America,Counter-Strike 2,52.25,17.39,1257.0,1024818,0.37,False
+2022,North America,Dota 2,68.33,23.93,1209.4,581921,0.37,False
+2022,North America,VALORANT,94.61,27.72,1103.8,1816699,0.37,False
+2022,North America,Mobile Legends: Bang Bang,63.47,9.73,1217.5,1586050,0.37,True
+2022,North America,Free Fire,49.73,10.15,1134.1,1059354,0.37,True
+2022,North America,Fortnite,75.48,25.45,1122.4,1023456,0.37,False
+2022,North America,PUBG Mobile,83.3,25.08,1796.2,1283252,0.37,True
+2022,Europe,League of Legends,104.35,34.43,845.0,1410616,0.37,False
+2022,Europe,Counter-Strike 2,83.98,28.06,1226.6,1312437,0.37,False
+2022,Europe,Dota 2,73.57,15.1,680.1,1343344,0.37,False
+2022,Europe,VALORANT,116.62,28.73,1685.9,2644578,0.37,False
+2022,Europe,Mobile Legends: Bang Bang,98.77,14.02,1363.1,1428516,0.37,True
+2022,Europe,Free Fire,93.05,24.96,1706.0,1954350,0.37,True
+2022,Europe,Fortnite,133.37,47.83,1108.3,1510793,0.37,False
+2022,Europe,PUBG Mobile,62.96,22.27,764.3,1495920,0.37,True
+2022,Latin America,League of Legends,33.17,6.45,322.6,539392,0.37,False
+2022,Latin America,Counter-Strike 2,32.09,7.59,694.9,550927,0.37,False
+2022,Latin America,Dota 2,38.65,12.06,488.4,580954,0.37,False
+2022,Latin America,VALORANT,26.53,9.62,294.1,449139,0.37,False
+2022,Latin America,Mobile Legends: Bang Bang,42.89,14.55,530.2,1045191,0.37,True
+2022,Latin America,Free Fire,48.29,12.11,422.0,906136,0.37,True
+2022,Latin America,Fortnite,61.76,20.97,1422.4,733509,0.37,False
+2022,Latin America,PUBG Mobile,35.05,8.19,780.7,816580,0.37,True
+2022,Middle East & Africa,League of Legends,21.52,8.25,272.7,473166,0.37,False
+2022,Middle East & Africa,Counter-Strike 2,27.3,4.08,508.0,428102,0.37,False
+2022,Middle East & Africa,Dota 2,25.27,9.65,572.8,295254,0.37,False
+2022,Middle East & Africa,VALORANT,14.92,5.64,273.4,258086,0.37,False
+2022,Middle East & Africa,Mobile Legends: Bang Bang,20.47,6.28,336.7,507557,0.37,True
+2022,Middle East & Africa,Free Fire,20.83,4.68,318.3,420805,0.37,True
+2022,Middle East & Africa,Fortnite,37.62,5.29,367.6,764287,0.37,False
+2022,Middle East & Africa,PUBG Mobile,26.34,4.5,249.1,611186,0.37,True
+2023,Asia-Pacific,League of Legends,231.51,49.93,3249.2,2125267,0.4,False
+2023,Asia-Pacific,Counter-Strike 2,277.59,120.4,3323.6,4769055,0.4,False
+2023,Asia-Pacific,Dota 2,457.14,122.85,6177.7,6245031,0.4,False
+2023,Asia-Pacific,VALORANT,449.63,120.33,7860.6,9181940,0.4,False
+2023,Asia-Pacific,Mobile Legends: Bang Bang,264.85,94.18,6430.5,2908091,0.4,True
+2023,Asia-Pacific,Free Fire,335.29,108.83,3233.4,5249440,0.4,True
+2023,Asia-Pacific,Fortnite,374.06,128.01,8050.8,8888472,0.4,False
+2023,Asia-Pacific,PUBG Mobile,249.93,46.87,6216.3,5938094,0.4,True
+2023,North America,League of Legends,81.65,20.23,1518.8,776922,0.4,False
+2023,North America,Counter-Strike 2,71.33,30.66,1519.0,1430119,0.4,False
+2023,North America,Dota 2,40.33,9.21,569.5,382693,0.4,False
+2023,North America,VALORANT,95.95,20.87,1415.2,1497074,0.4,False
+2023,North America,Mobile Legends: Bang Bang,75.67,29.45,1244.7,1881730,0.4,True
+2023,North America,Free Fire,78.77,35.19,786.0,1724816,0.4,True
+2023,North America,Fortnite,72.47,23.76,1572.7,1553090,0.4,False
+2023,North America,PUBG Mobile,48.88,14.63,535.2,968524,0.4,True
+2023,Europe,League of Legends,108.96,28.81,2395.2,1117182,0.4,False
+2023,Europe,Counter-Strike 2,157.4,36.66,2881.5,3305734,0.4,False
+2023,Europe,Dota 2,77.32,19.15,811.0,1101687,0.4,False
+2023,Europe,VALORANT,55.37,11.97,1349.6,960270,0.4,False
+2023,Europe,Mobile Legends: Bang Bang,139.44,32.09,2315.3,2157313,0.4,True
+2023,Europe,Free Fire,75.49,14.12,1399.1,1438357,0.4,True
+2023,Europe,Fortnite,62.12,26.62,982.5,558369,0.4,False
+2023,Europe,PUBG Mobile,119.95,48.04,2965.5,1447362,0.4,True
+2023,Latin America,League of Legends,28.1,7.34,273.1,555531,0.4,False
+2023,Latin America,Counter-Strike 2,30.27,12.45,660.9,558670,0.4,False
+2023,Latin America,Dota 2,41.15,11.11,627.3,420650,0.4,False
+2023,Latin America,VALORANT,59.53,11.64,848.4,895350,0.4,False
+2023,Latin America,Mobile Legends: Bang Bang,64.03,20.5,524.2,965231,0.4,True
+2023,Latin America,Free Fire,36.92,9.58,772.5,381383,0.4,True
+2023,Latin America,Fortnite,42.28,6.74,511.6,1039549,0.4,False
+2023,Latin America,PUBG Mobile,68.18,15.69,672.6,1180565,0.4,True
+2023,Middle East & Africa,League of Legends,31.79,4.61,518.2,335413,0.4,False
+2023,Middle East & Africa,Counter-Strike 2,27.3,6.71,392.8,401471,0.4,False
+2023,Middle East & Africa,Dota 2,31.26,10.78,757.7,668215,0.4,False
+2023,Middle East & Africa,VALORANT,26.58,6.39,327.7,592541,0.4,False
+2023,Middle East & Africa,Mobile Legends: Bang Bang,21.23,4.85,399.8,407827,0.4,True
+2023,Middle East & Africa,Free Fire,40.25,11.73,367.6,676774,0.4,True
+2023,Middle East & Africa,Fortnite,22.87,5.83,447.4,199138,0.4,False
+2023,Middle East & Africa,PUBG Mobile,21.04,3.06,193.8,172675,0.4,True
+2024,Asia-Pacific,League of Legends,524.04,115.53,6834.0,7307674,0.43,False
+2024,Asia-Pacific,Counter-Strike 2,455.17,82.89,4988.6,4402763,0.43,False
+2024,Asia-Pacific,Dota 2,437.33,85.61,3654.4,4109550,0.43,False
+2024,Asia-Pacific,VALORANT,442.34,173.0,8236.0,6410797,0.43,False
+2024,Asia-Pacific,Mobile Legends: Bang Bang,227.42,84.55,4814.3,4308852,0.43,True
+2024,Asia-Pacific,Free Fire,293.26,149.18,6328.1,3805964,0.43,True
+2024,Asia-Pacific,Fortnite,504.92,148.58,10460.6,11007389,0.43,False
+2024,Asia-Pacific,PUBG Mobile,335.76,93.55,7983.4,3968124,0.43,True
+2024,North America,League of Legends,64.45,17.61,1187.2,1548946,0.43,False
+2024,North America,Counter-Strike 2,49.64,11.54,1145.5,942013,0.43,False
+2024,North America,Dota 2,68.89,23.56,1542.5,1627284,0.43,False
+2024,North America,VALORANT,65.21,16.08,1455.1,1329240,0.43,False
+2024,North America,Mobile Legends: Bang Bang,95.75,17.27,1653.2,2368817,0.43,True
+2024,North America,Free Fire,81.42,18.74,833.7,1656200,0.43,True
+2024,North America,Fortnite,81.95,26.34,1826.9,1676601,0.43,False
+2024,North America,PUBG Mobile,79.05,21.77,1032.3,1391720,0.43,True
+2024,Europe,League of Legends,146.46,40.97,3066.7,1570190,0.43,False
+2024,Europe,Counter-Strike 2,86.24,22.67,1754.9,2143916,0.43,False
+2024,Europe,Dota 2,72.24,27.66,828.5,1259609,0.43,False
+2024,Europe,VALORANT,137.43,25.57,1929.8,2930711,0.43,False
+2024,Europe,Mobile Legends: Bang Bang,92.64,41.21,796.8,1915632,0.43,True
+2024,Europe,Free Fire,99.81,20.71,1353.2,1051081,0.43,True
+2024,Europe,Fortnite,107.57,39.58,1534.1,1680909,0.43,False
+2024,Europe,PUBG Mobile,150.51,40.32,2205.8,2259774,0.43,True
+2024,Latin America,League of Legends,45.59,18.02,640.3,980308,0.43,False
+2024,Latin America,Counter-Strike 2,34.35,9.21,649.9,312677,0.43,False
+2024,Latin America,Dota 2,53.64,15.71,979.3,1045891,0.43,False
+2024,Latin America,VALORANT,55.57,22.95,915.2,517348,0.43,False
+2024,Latin America,Mobile Legends: Bang Bang,29.71,11.57,595.2,636080,0.43,True
+2024,Latin America,Free Fire,48.69,9.14,661.1,748718,0.43,True
+2024,Latin America,Fortnite,29.32,10.26,601.2,732140,0.43,False
+2024,Latin America,PUBG Mobile,70.03,17.27,1317.5,1495462,0.43,True
+2024,Middle East & Africa,League of Legends,20.59,8.1,299.1,364914,0.43,False
+2024,Middle East & Africa,Counter-Strike 2,28.76,8.03,393.6,242851,0.43,False
+2024,Middle East & Africa,Dota 2,21.57,4.17,362.6,282125,0.43,False
+2024,Middle East & Africa,VALORANT,37.59,10.94,858.3,838658,0.43,False
+2024,Middle East & Africa,Mobile Legends: Bang Bang,25.82,6.24,418.5,265106,0.43,True
+2024,Middle East & Africa,Free Fire,22.3,5.76,343.9,454870,0.43,True
+2024,Middle East & Africa,Fortnite,32.2,11.71,331.6,668799,0.43,False
+2024,Middle East & Africa,PUBG Mobile,40.93,5.57,367.2,523822,0.43,True
+2025,Asia-Pacific,League of Legends,269.52,121.97,3299.5,3402192,0.46,False
+2025,Asia-Pacific,Counter-Strike 2,438.39,165.2,3994.3,7140830,0.46,False
+2025,Asia-Pacific,Dota 2,191.63,94.48,1986.7,3267533,0.46,False
+2025,Asia-Pacific,VALORANT,323.13,139.34,2705.0,6231455,0.46,False
+2025,Asia-Pacific,Mobile Legends: Bang Bang,520.07,211.05,4622.6,7863231,0.46,True
+2025,Asia-Pacific,Free Fire,327.05,128.28,4042.7,6253606,0.46,True
+2025,Asia-Pacific,Fortnite,288.36,78.35,7071.8,5289947,0.46,False
+2025,Asia-Pacific,PUBG Mobile,275.59,61.39,3260.3,3380484,0.46,True
+2025,North America,League of Legends,102.32,29.56,1018.2,2314820,0.46,False
+2025,North America,Counter-Strike 2,76.01,32.11,1310.4,713687,0.46,False
+2025,North America,Dota 2,74.94,14.52,1804.2,1682291,0.46,False
+2025,North America,VALORANT,87.21,23.35,1662.8,1506347,0.46,False
+2025,North America,Mobile Legends: Bang Bang,50.94,19.15,805.2,452507,0.46,True
+2025,North America,Free Fire,84.41,21.03,911.7,1149161,0.46,True
+2025,North America,Fortnite,94.75,19.17,2172.0,2174794,0.46,False
+2025,North America,PUBG Mobile,90.56,27.82,2240.9,1912976,0.46,True
+2025,Europe,League of Legends,60.09,20.28,1409.6,1031046,0.46,False
+2025,Europe,Counter-Strike 2,98.36,39.08,2161.6,1423041,0.46,False
+2025,Europe,Dota 2,169.33,29.07,2861.1,2181168,0.46,False
+2025,Europe,VALORANT,148.89,47.39,3210.8,2193421,0.46,False
+2025,Europe,Mobile Legends: Bang Bang,157.91,29.66,3131.4,3392798,0.46,True
+2025,Europe,Free Fire,114.11,40.61,1450.1,2820894,0.46,True
+2025,Europe,Fortnite,73.43,16.5,1703.5,1404263,0.46,False
+2025,Europe,PUBG Mobile,82.42,27.24,776.3,1895781,0.46,True
+2025,Latin America,League of Legends,64.76,27.42,978.1,1601618,0.46,False
+2025,Latin America,Counter-Strike 2,62.16,11.36,1429.3,949061,0.46,False
+2025,Latin America,Dota 2,30.55,11.63,518.3,618006,0.46,False
+2025,Latin America,VALORANT,56.76,24.3,634.9,1282041,0.46,False
+2025,Latin America,Mobile Legends: Bang Bang,66.34,22.85,885.2,1062063,0.46,True
+2025,Latin America,Free Fire,64.31,16.22,1054.9,1420085,0.46,True
+2025,Latin America,Fortnite,39.25,15.83,865.2,381184,0.46,False
+2025,Latin America,PUBG Mobile,35.28,10.1,552.4,731387,0.46,True
+2025,Middle East & Africa,League of Legends,38.19,8.98,851.9,611525,0.46,False
+2025,Middle East & Africa,Counter-Strike 2,47.37,8.14,923.5,640749,0.46,False
+2025,Middle East & Africa,Dota 2,30.92,7.29,697.1,366725,0.46,False
+2025,Middle East & Africa,VALORANT,37.62,13.64,744.9,628822,0.46,False
+2025,Middle East & Africa,Mobile Legends: Bang Bang,24.28,4.23,319.8,463921,0.46,True
+2025,Middle East & Africa,Free Fire,50.41,16.07,1079.0,973222,0.46,True
+2025,Middle East & Africa,Fortnite,30.55,8.89,535.4,302001,0.46,False
+2025,Middle East & Africa,PUBG Mobile,30.63,12.28,529.7,443117,0.46,True
+2026,Asia-Pacific,League of Legends,455.4,146.74,3968.5,9371287,0.49,False
+2026,Asia-Pacific,Counter-Strike 2,475.2,208.71,6162.2,11159086,0.49,False
+2026,Asia-Pacific,Dota 2,527.07,71.76,12843.6,10727728,0.49,False
+2026,Asia-Pacific,VALORANT,372.87,75.93,8515.2,3696596,0.49,False
+2026,Asia-Pacific,Mobile Legends: Bang Bang,461.47,79.88,5589.4,3789031,0.49,True
+2026,Asia-Pacific,Free Fire,350.43,123.31,4574.2,4590170,0.49,True
+2026,Asia-Pacific,Fortnite,382.11,192.96,8593.1,7394907,0.49,False
+2026,Asia-Pacific,PUBG Mobile,485.41,84.79,4534.9,5859684,0.49,True
+2026,North America,League of Legends,82.67,32.43,2060.2,1863851,0.49,False
+2026,North America,Counter-Strike 2,69.02,32.83,1254.9,686981,0.49,False
+2026,North America,Dota 2,64.58,19.13,1427.2,1481738,0.49,False
+2026,North America,VALORANT,87.53,23.85,1171.8,1346866,0.49,False
+2026,North America,Mobile Legends: Bang Bang,104.3,41.15,1620.5,1910754,0.49,True
+2026,North America,Free Fire,94.17,32.21,1133.4,1573539,0.49,True
+2026,North America,Fortnite,53.58,16.36,1022.7,1294412,0.49,False
+2026,North America,PUBG Mobile,97.47,26.36,1830.5,897322,0.49,True
+2026,Europe,League of Legends,93.6,28.41,821.4,971591,0.49,False
+2026,Europe,Counter-Strike 2,120.39,24.83,1949.7,1364443,0.49,False
+2026,Europe,Dota 2,122.45,27.98,2055.0,991077,0.49,False
+2026,Europe,VALORANT,66.34,11.83,652.5,912848,0.49,False
+2026,Europe,Mobile Legends: Bang Bang,157.56,45.73,2046.6,3756216,0.49,True
+2026,Europe,Free Fire,94.45,37.27,938.4,1309973,0.49,True
+2026,Europe,Fortnite,142.6,36.34,2843.2,3547517,0.49,False
+2026,Europe,PUBG Mobile,79.12,22.94,1200.3,1185728,0.49,True
+2026,Latin America,League of Legends,78.89,23.74,1046.0,1735955,0.49,False
+2026,Latin America,Counter-Strike 2,84.35,11.06,1587.4,748158,0.49,False
+2026,Latin America,Dota 2,36.39,14.38,715.9,361951,0.49,False
+2026,Latin America,VALORANT,48.84,12.74,491.2,738523,0.49,False
+2026,Latin America,Mobile Legends: Bang Bang,54.52,11.26,765.0,1308954,0.49,True
+2026,Latin America,Free Fire,66.63,15.81,1205.6,544555,0.49,True
+2026,Latin America,Fortnite,70.81,19.94,1618.3,1438018,0.49,False
+2026,Latin America,PUBG Mobile,44.31,6.38,756.7,461539,0.49,True
+2026,Middle East & Africa,League of Legends,20.22,4.89,328.8,360164,0.49,False
+2026,Middle East & Africa,Counter-Strike 2,18.47,6.79,255.5,376688,0.49,False
+2026,Middle East & Africa,Dota 2,43.73,13.51,669.5,850216,0.49,False
+2026,Middle East & Africa,VALORANT,25.92,10.68,404.1,559131,0.49,False
+2026,Middle East & Africa,Mobile Legends: Bang Bang,49.25,18.0,754.8,660924,0.49,True
+2026,Middle East & Africa,Free Fire,34.62,11.85,692.3,682138,0.49,True
+2026,Middle East & Africa,Fortnite,26.71,8.46,278.4,617771,0.49,False
+2026,Middle East & Africa,PUBG Mobile,25.88,4.65,491.1,487191,0.49,True
